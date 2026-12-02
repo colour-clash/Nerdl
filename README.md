@@ -1,2 +1,2 @@
 # Nerdl
-like Wordel but don't solve the word
+like Wordl but don't solve the word
